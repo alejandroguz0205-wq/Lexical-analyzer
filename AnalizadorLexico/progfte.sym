@@ -1,0 +1,3 @@
+posicion : (entero,0)
+b : (cadena,hola)
+ab : (entero,ref(a))

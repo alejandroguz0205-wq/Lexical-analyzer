@@ -1,0 +1,28 @@
+pf2025
+Prueba1
+
+//variables
+decl
+entero posicion = 0
+cadena b = "hola";
+
+
+
+leer();
+inicio
+//codigo
+entero ab = a - b;
+imprimir(a);
+imprimir(ab);   
+
+si (a > 0 and b > 0)
+    imprimir(a);
+si (a > b)
+imprimir(ab);
+si (a < b)
+
+
+                imprimir(e);
+sino
+imprimir(d);
+fin
